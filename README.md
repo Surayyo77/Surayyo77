@@ -14,8 +14,6 @@
 * 💻 Interested in Software Engineering, Web Development, and Artificial Intelligence
 * ✅ Skilled in HTML, CSS, JavaScript, Python, Git, and GitHub
 * 📚 Currently expanding my knowledge by building projects and strengthening software development fundamentals
-* 🤖 Planning to begin my journey into Artificial Intelligence and Machine Learning
-* 🎯 Aspiring to build scalable, user-focused software solutions
 * 🚀 Committed to continuous learning and professional growth
 
 ---
