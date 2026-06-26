@@ -2,7 +2,7 @@
 
 # Hi there 👋 I'm Surayyo
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=4EA6FF&center=true&vCenter=true&random=false&width=700&lines=Software+Engineering+Student;Future+AI+Engineer;Web+Developer;Always+Learning+New+Things+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=4EA6FF&center=true&vCenter=true&random=false&width=700&lines=Software+Engineering+Student;Web+Developer;Always+Learning+New+Things+🚀" />
 
 </div>
 
