@@ -8,21 +8,22 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👩‍💻 About Me
 
 * 🎓 Software Engineering Student
-* 💻 Passionate about Web Development & Artificial Intelligence
-* 🌱 Currently learning HTML, CSS, JavaScript and Python
-* 🎯 Goal: Become a Professional Software Engineer
-* 🚀 Building projects and improving my coding skills every day
-* 📚 Always exploring new technologies
+* 💻 Interested in Software Engineering, Web Development, and Artificial Intelligence
+* ✅ Skilled in HTML, CSS, JavaScript, Python, Git, and GitHub
+* 📚 Currently expanding my knowledge by building projects and strengthening software development fundamentals
+* 🤖 Planning to begin my journey into Artificial Intelligence and Machine Learning
+* 🎯 Aspiring to build scalable, user-focused software solutions
+* 🚀 Committed to continuous learning and professional growth
 
 ---
 
 ## 🛠 Languages & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,cpp,blender" />
 </p>
 
 ---
@@ -53,27 +54,24 @@
 
 <p align="left">
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+<a href="mailto:s.abdugaffarova77@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_USERNAME">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="https://t.me/iamabdugafforova">
+  <img src="https://skillicons.dev/icons?i=telegram" />
+</a>
+
+<a href="https://www.instagram.com/surayyo_abdugaffarova">
+  <img src="https://skillicons.dev/icons?i=instagram" />
+</a>
+
+<a href="https://www.linkedin.com/in/surayyo-abdugafforova-869143384/">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
 </p>
 
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Surayyo77&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</p>
-
----
-
-<div align="center">
 
 ### ⭐ Thanks for visiting my profile!
 
